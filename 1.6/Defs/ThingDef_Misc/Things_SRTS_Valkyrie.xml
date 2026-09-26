@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <!-- Valkyrie -->
-  <ThingDef ParentName="SkyfallerBase">
+  <ThingDef ParentName="ShuttleSkyfallerBase">
     <defName>40KValkyrie_Incoming</defName>
     <label>Gunship incoming</label>
     <thingClass>SRTS.SRTSIncoming</thingClass>
@@ -20,7 +20,7 @@
       <motesPerCell>0</motesPerCell>
     </skyfaller>
   </ThingDef>
-  <ThingDef ParentName="BomberSkyfallerBase">
+  <ThingDef ParentName="BomberShuttleSkyfallerBase">
     <defName>40KValkyrie_BomberRun</defName>
     <label>Gunship Assaulting</label>
     <thingClass>SRTS.SRTSBombing</thingClass>
@@ -40,7 +40,7 @@
       <motesPerCell>0</motesPerCell>
     </skyfaller>
   </ThingDef>
-  <ThingDef ParentName="SkyfallerBase">
+  <ThingDef ParentName="ShuttleSkyfallerBase">
     <defName>40KValkyrie_Leaving</defName>
     <label>Gunship leaving</label>
     <thingClass>SRTS.SRTSLeaving</thingClass>

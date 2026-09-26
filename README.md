@@ -1,14 +1,14 @@
 # [SRTS Submod - Valkyrie Gunship (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3040169760)
 
-![Image](https://i.imgur.com/buuPQel.png)
+![Image](https://img.litet.net/logos/Info.png)
 
 Update of Col.Rices mod https://steamcommunity.com/sharedfiles/filedetails/?id=2142028026
 
-![Image](https://i.imgur.com/pufA0kM.png)
+![Image](https://img.litet.net/logos/Notice.png)
 	
-![Image](https://i.imgur.com/Z4GOv8H.png)
+![Image](https://img.litet.net/logos/OriginalDescription.png)
 
-![Image](https://imgur.com/hhjAkMa.png)
+![Image](https://img.litet.net/hhjAkMa.png)
 
 # ** The Astra Militarum's greatest air support asset are now in your hand. Guardsman, serve the Emperor wells. **
 
@@ -30,14 +30,14 @@ Recommend to play with:
 
 ** The Emperor Protects, Guardsmen.**
 
-![Image](https://imgur.com/zuz4mHg.png)
+![Image](https://img.litet.net/zuz4mHg.png)
 
 **Credit To Great Folks**
 Neceros - For creating SRTS Expanded.
 ChickPlucker - For Motivational support.
 Warhammer 40K - For Creating our glorious universe and the Valkyrie.
 
-![Image](https://imgur.com/OSY76HV.png)
+![Image](https://img.litet.net/OSY76HV.png)
 
 V1: Release
 
@@ -45,13 +45,13 @@ V1.1: Fix bug where the aircraft won't launch/duplicate &amp; turning the wrong 
 
 V1.2: Fixed typo in texture path making the plane flies backward.
 
-![Image](https://i.imgur.com/PwoNOj4.png)
+![Image](https://img.litet.net/logos/ReportingIssues.png)
 
 
 
 -  See if the the error persists if you just have this mod and its requirements active.
 -  If not, try adding your other mods until it happens again.
--  Post your error-log using the [Log Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404) or the standalone [Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404) and command Ctrl+F12
+-  Always post your log using the [Log Uploader](https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404)
 -  For best support, please use the Discord-channel for error-reporting.
 -  Do not report errors by making a discussion-thread, I get no notification of that.
 -  If you have the solution for a problem, please post it to the GitHub repository.
@@ -59,4 +59,4 @@ V1.2: Fixed typo in texture path making the plane flies backward.
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/SRTSSubmodValkyrieGunship?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3040169760) | tags:  air support
+[![Image](https://img.shields.io/github/v/release/emipa606/SRTSSubmodValkyrieGunship?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3040169760) | air support
